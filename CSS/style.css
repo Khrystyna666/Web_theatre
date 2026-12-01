@@ -1,0 +1,61 @@
+:root{
+    --width-full: 100%;
+    --width-12col: 1200px;
+
+    --grid-gap: 10px;
+    --padding-default: 20px;
+
+    --background-color-nav: #3b4932;
+    --background-color-light: #f8f5ec;
+    --background-color-dark-bg: #123020;
+    --primary-color: #d5a331;
+    --color-dark: #3b4932;
+    --color-white: #ffffff;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--background-color-light);
+    color: var(--color-dark);
+}
+
+.navigation{
+    width: var(--width-full);
+    background-color: var(--background-color-nav);
+}
+
+.menu_container{
+    max-width: var(--width-12col);
+    display: flex;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img{
+    width: 170px;
+    height: auto;
+}
+
+.menu_icons{
+    display: flex;
+    align-items: center;
+    gap: var(--grid-gap);
+    color: var(--color-white);
+}
+
+.menu_icons a{
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.menu_icons svg{
+    width: 25px;
+    height: 25px;
+    stroke-width: 1;
+}
