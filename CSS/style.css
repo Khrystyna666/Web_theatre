@@ -213,3 +213,198 @@ body{
     top: 100;
     right: 0;
 }
+
+.tickets {
+    width: var(--width-full);
+    background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='50' height='100' patternTransform='scale(3) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='%2323371fff'/><path d='M12.5 0L0 25l12.5 25L25 25 12.5 0zm25 50L25 75l12.5 25L50 75 37.5 50z' stroke-width='1' stroke='none' fill='%23354020ff'/><path d='M37.5 0L50 25 37.5 50 25 25zm-25 50L25 75l-12.5 25L0 75z' stroke-width='1' stroke='none' fill='%23354020ff'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,0)' fill='url(%23a)'/></svg>");
+}
+
+.tickets_container {
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    padding: var(--padding-default);
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--grid-gap);
+    color: var(--color-white);
+}
+
+.tickets_container h2 {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.tickets_container p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.actors {
+    width: var(--width-full);
+    background-color: var(--background-color-light);
+    padding: 60px 20px;
+}
+
+.actors_container {
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.actors_text h2 {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.actors_text p {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.actors_img {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--grid-gap);
+}
+
+.actors_img img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: var(--color-dark);
+}
+
+
+.your_visit {
+    width: var(--width-full);
+    background-color: var(--background-color-light);
+    padding: 60px 20px;
+}
+
+.visit_container {
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    position: relative;
+}
+
+.visit_container h2 {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.visit_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--grid-gap);
+    margin-top: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.visit_card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-dark);
+    border-radius: 8px;
+    padding: 30px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.visit_card svg {
+    width: 35px;
+    height: 35px;
+    color: var(--primary-color);
+    stroke-width: 1.5;
+    margin-left: -3px;
+}
+
+.visit_card h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+.visit_card p {
+    line-height: 1.6;
+    margin-left: 5px;
+}
+
+.visit_bow {
+    position: absolute;
+    width: 280px;
+    right: 0;
+    top: -180px;
+    z-index: 0;
+}
+
+
+.footer {
+    width: var(--width-full);
+    background-color: var(--background-color-dark-bg);
+    color: var(--color-white);
+    padding: 60px 20px 30px;
+    border-bottom: 25px solid var(--primary-color);
+}
+
+.footer_container {
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer_title {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.footer_title h2 {
+    font-size: 40px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.footer_title p {
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.footer_container h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.footer_container p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer_tickets .button {
+    margin-top: 0;
+}
+
+.footer_bottom {
+    max-width: var(--width-12col);
+    margin: 40px auto 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer_bottom img {
+    width: 170px;
+    height: auto;
+}
