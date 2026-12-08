@@ -75,7 +75,7 @@ html {
 
 .hero{
     width: var(--width-full);
-    background-image: url("../img/heroImg.png");
+    background-image: url("../img/heroImg.webp");
     background-size: cover;
     background-position: center;
 }
