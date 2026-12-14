@@ -82,7 +82,7 @@ html {
     width: var(--width-full);
     background-image: url("../img/hero_img.webp");
     background-size: cover;
-    background-position: bottom 50% center;
+    background-position: center bottom;
 }
 
 .hero_img {
@@ -463,7 +463,7 @@ html {
 
 .footer_contact a:hover {
     color: var(--primary-color);
-    text-decoration: underline;
+    text-decoration: none;
     cursor: pointer;
 }
 
