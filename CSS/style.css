@@ -66,6 +66,7 @@ html {
 .menu_icons a{
     color: var(--color-white);
     text-decoration: none;
+    padding-left: 10px;
 }
 
 .menu_icons svg{
@@ -76,9 +77,9 @@ html {
 
 .hero{
     width: var(--width-full);
-    background-image: url("../img/heroImg.webp");
+    background-image: url("../img/hero_img.webp");
     background-size: cover;
-    background-position: center;
+    background-position: bottom 50% center;
 }
 
 .hero_img {
@@ -108,6 +109,8 @@ html {
     font-size: 40px;
     font-weight: 400;
     text-transform: uppercase;
+    display: flex;
+    justify-content: center;
 }
 
 .hero_hat{
@@ -380,6 +383,7 @@ html {
     color: var(--color-white);
     padding: 60px 20px 30px;
     border-bottom: 25px solid var(--primary-color);
+    margin-top: 100px;
 }
 
 .footer_container {
@@ -436,7 +440,54 @@ html {
     width: 170px;
     height: auto;
 }
+.footer_contact a {
+    color: var(--color-white);
+    text-decoration: none;
+}
 
+.button:hover {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.menu_icons a:hover {
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.footer_contact a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.button,
+.menu_icons a,
+.footer_contact a {
+    transition: 0.3s;
+}
+
+.tickets .button:hover,
+.footer .button:hover {
+    border: 1px solid var(--primary-color);
+}
+
+.tickets .button,
+.footer .button {
+    border: 1px solid transparent;
+}
+
+
+@media (max-width: 1080px) {
+    .about_hood {
+        display: none;
+    }
+
+    .about_play_text h2 {
+        padding-right: 0;
+    }
+}
 
 /* Mobile version */
 
