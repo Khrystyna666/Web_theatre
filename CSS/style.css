@@ -80,7 +80,7 @@ html {
 
 .hero{
     width: var(--width-full);
-    background-image: url("../img/hero_img.webp");
+    background-image: url("../img/hero_img.jpg");
     background-size: cover;
     background-position: center bottom;
 }
